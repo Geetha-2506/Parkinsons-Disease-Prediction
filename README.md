@@ -1,6 +1,3 @@
-# Parkinsons-Disease-Prediction
-ML and DL techniques for Parkinson's disease classification
-
 # Parkinson's Disease Classification Using Machine Learning and Deep Learning
 
 ## Project Overview
